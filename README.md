@@ -1,0 +1,1 @@
+# ai-writing-pattern-detector
