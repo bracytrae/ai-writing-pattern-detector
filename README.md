@@ -4,7 +4,7 @@ Charts:
 
 * Trae - IPO Chart 
 
-* Nou - UML Diagram 
+* Nou - UML Diagram (Complete)
 
 * Teme - Hierarchy Chart 
 
