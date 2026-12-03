@@ -1,11 +1,12 @@
 # ai-writing-pattern-detector
 
-Charts 
+Charts:
 
-Trae - IPO Chart 
+* Trae - IPO Chart 
 
-Nou - UML Diagram 
+* Nou - UML Diagram 
 
-Teme - Hierarchy Chart 
+* Teme - Hierarchy Chart 
 
 Submission Expectation: 8:00 PM
+
